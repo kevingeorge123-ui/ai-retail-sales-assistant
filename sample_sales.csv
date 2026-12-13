@@ -1,0 +1,303 @@
+Order ID,Order Date,Product Name,Category,Quantity,Unit Price,Sales
+ORD-1001,2025-01-01,Face Moisturizer,Beauty,2,22.99,45.98
+ORD-1002,2025-01-02,Running Shoes,Clothing,1,69.99,69.99
+ORD-1003,2025-01-03,Wireless Earbuds,Electronics,1,79.99,79.99
+ORD-1004,2025-01-04,Face Moisturizer,Beauty,1,22.99,22.99
+ORD-1005,2025-01-05,Winter Jacket,Clothing,1,107.99,107.99
+ORD-1006,2025-01-05,Perfume,Beauty,3,64.99,$194.97
+ORD-1007,2025-01-09,Face Moisturizer,Beauty,5,22.99,114.95
+ORD-1008,2025-01-11,Face Moisturizer,Beauty,1,22.99,22.99
+ORD-1009,2025-01-12,Cotton T-Shirt,Clothing,2,14.99,29.98
+ORD-1010,2025-01-13,Smart Watch,Electronics,3,149.99,449.97
+ORD-1011,2025-01-14,Air Fryer,,1,80.99,80.99
+ORD-1012,2025-01-20,Bluetooth Speaker,Electronics,3,44.99,134.97
+ORD-1013,2025-01-21,Coffee Maker,Home & Kitchen,3,59.99,179.97
+ORD-1014,2025-01-22,Bluetooth Speaker,Electronics,2,44.99,89.98
+ORD-1015,2025-01-25,Coffee Maker,Home & Kitchen,4,59.99,239.96
+ORD-1016,2025-01-25,Coffee Maker,Home & Kitchen,2,59.99,119.98
+ORD-1017,2025-01-25,Shampoo,Beauty,1,11.99,11.99
+ORD-1018,2025-01-28,Phone Charger,Electronics,5,19.99,99.95
+ORD-1019,2025-01-30,Wireless Earbuds,Electronics,2,79.99,159.98
+ORD-1020,2025-01-31,Cotton T-Shirt,Clothing,1,14.99,14.99
+ORD-1021,2025-01-31,Air Fryer,Home & Kitchen,2,89.99,179.98
+ORD-1021,2025-01-31,Air Fryer,Home & Kitchen,2,89.99,179.98
+ORD-1022,2025-01-31,Wireless Earbuds,Electronics,2,79.99,159.98
+ORD-1022,2025-01-31,Wireless Earbuds,Electronics,2,79.99,159.98
+ORD-1023,2025-02-01,Coffee Maker,Home & Kitchen,1,59.99,59.99
+ORD-1024,2025-02-02,Running Shoes,Clothing,2,69.99,139.98
+ORD-1025,2025-02-03,Cotton T-Shirt,Clothing,1,14.99,14.99
+ORD-1026,2025-02-04,Winter Jacket,Clothing,1,119.99,119.99
+ORD-1027,2025-02-06,Storage Containers,Home & Kitchen,1,22.49,22.49
+ORD-1028,2025-02-07,Winter Jacket,Clothing,4,119.99,479.96
+ORD-1029,2025-02-08,Air Fryer,Home & Kitchen,3,89.99,269.97
+ORD-1030,2025-02-09,Smart Watch,Electronics,2,149.99,299.98
+ORD-1031,2025-02-09,Cutlery Set,Home & Kitchen,2,34.99,69.98
+ORD-1032,2025-02-11,Storage Containers,Home & Kitchen,3,24.99,N/A
+ORD-1033,2025-02-11,Winter Jacket,Clothing,1,119.99,119.99
+ORD-1034,2025-02-11,Wireless Earbuds,Electronics,5,79.99,399.95
+ORD-1035,2025-02-13,Winter Jacket,Clothing,1,119.99,119.99
+ORD-1036,2025-02-15,Phone Charger,Electronics,1,17.99,17.99
+ORD-1037,2025-02-16,Running Shoes,Clothing,3,62.99,188.97
+ORD-1038,2025-02-17,Air Fryer,Home & Kitchen,2,89.99,179.98
+ORD-1039,2025-02-19,Cotton T-Shirt,Clothing,1,13.49,13.49
+ORD-1040,2025-02-21,Bluetooth Speaker,Electronics,2,49.99,99.98
+ORD-1041,2025-02-21,Face Moisturizer,Beauty,4,22.99,91.96
+ORD-1042,2025-02-24,Cotton T-Shirt,Clothing,1,13.49,13.49
+ORD-1043,unknown,Wireless Earbuds,Electronics,1,79.99,79.99
+ORD-1044,2025-02-27,Cutlery Set,Home & Kitchen,3,34.99,104.97
+ORD-1045,2025-03-07,Shampoo,Beauty,4,10.79,43.16
+ORD-1046,2025-03-07,Denim Jeans,Clothing,2,49.99,99.98
+ORD-1047,2025-03-08,Cotton T-Shirt,Clothing,2,14.99,29.98
+ORD-1048,2025-03-09,Cotton T-Shirt,Clothing,3,14.99,44.97
+ORD-1049,2025-03-09,Cotton T-Shirt,Clothing,2,14.99,29.98
+ORD-1050,2025-03-11,Smart Watch,Electronics,1,149.99,149.99
+ORD-1051,2025-03-12,Bluetooth Speaker,Electronics,1,49.99,49.99
+ORD-1052,2025-03-14,Phone Charger,Electronics,1,19.99,19.99
+ORD-1053,2025-03-18,Cotton T-Shirt,Clothing,1,13.49,13.49
+ORD-1054,2025-03-21,Coffee Maker,Home & Kitchen,2,59.99,119.98
+ORD-1055,2025-03-23,Bluetooth Speaker,Electronics,2,49.99,99.98
+ORD-1056,2025-03-23,Face Moisturizer,,3,20.69,62.07
+ORD-1057,2025-03-26,Cutlery Set,Home & Kitchen,4,34.99,139.96
+ORD-1058,2025-03-27,Cotton T-Shirt,Clothing,4,13.49,53.96
+ORD-1059,2025-03-28,Storage Containers,Home & Kitchen,3,24.99,74.97
+ORD-1060,2025-03-29,Cutlery Set,Home & Kitchen,1,31.49,31.49
+ORD-1061,2025-03-31,Wireless Earbuds,Electronics,1,71.99,71.99
+ORD-1062,2025-03-31,Cotton T-Shirt,Clothing,3,14.99,44.97
+ORD-1063,2025-04-01,Perfume,Beauty,2,58.49,116.98
+ORD-1064,2025-04-01,Running Shoes,Clothing,2,69.99,139.98
+ORD-1065,2025-04-02,,Clothing,1,107.99,107.99
+ORD-1066,2025-04-02,Phone Charger,Electronics,1,19.99,19.99
+ORD-1067,2025-04-04,Bluetooth Speaker,Electronics,1,44.99,44.99
+ORD-1068,2025-04-04,Smart Watch,Electronics,5,134.99,674.95
+ORD-1069,2025-04-04,Bluetooth Speaker,Electronics,1,49.99,49.99
+ORD-1070,2025-04-04,Cotton T-Shirt,Clothing,1,14.99,14.99
+ORD-1071,2025-04-06,Bluetooth Speaker,Electronics,1,49.99,49.99
+ORD-1072,2025-04-06,Cotton T-Shirt,Clothing,4,14.99,59.96
+ORD-1073,2025-04-08,Denim Jeans,Clothing,2,49.99,99.98
+ORD-1074,2025-04-08,Phone Charger,Electronics,2,19.99,39.98
+ORD-1075,2025-04-08,Cutlery Set,Home & Kitchen,1,34.99,34.99
+ORD-1076,2025-04-09,Phone Charger,Electronics,2,19.99,$39.98
+ORD-1077,2025-04-10,Cotton T-Shirt,Clothing,1,14.99,14.99
+ORD-1078,2025-04-11,Phone Charger,Electronics,1,19.99,19.99
+ORD-1079,2025-04-12,Running Shoes,Clothing,4,62.99,251.96
+ORD-1080,2025-04-12,Air Fryer,Home & Kitchen,3,89.99,269.97
+ORD-1081,2025-04-15,Running Shoes,Clothing,3,69.99,209.97
+ORD-1082,2025-04-16,Phone Charger,Electronics,3,19.99,59.97
+ORD-1083,2025-04-16,Denim Jeans,Clothing,2,49.99,99.98
+ORD-1084,2025-04-17,Coffee Maker,Home & Kitchen,2,59.99,119.98
+ORD-1085,2025-04-22,Wireless Earbuds,Electronics,2,79.99,159.98
+ORD-1086,2025-04-22,Denim Jeans,Clothing,3,49.99,149.97
+ORD-1087,2025-04-23,Air Fryer,Home & Kitchen,1,80.99,N/A
+ORD-1088,2025-04-23,Cotton T-Shirt,Clothing,2,14.99,29.98
+ORD-1089,2025-04-23,Running Shoes,Clothing,4,62.99,251.96
+ORD-1090,2025-04-23,Cutlery Set,Home & Kitchen,3,34.99,104.97
+ORD-1091,2025-04-23,Coffee Maker,Home & Kitchen,1,59.99,59.99
+ORD-1092,2025-04-23,Smart Watch,Electronics,2,134.99,269.98
+ORD-1093,2025-04-24,Running Shoes,Clothing,2,69.99,139.98
+ORD-1094,2025-04-24,Wireless Earbuds,Electronics,4,79.99,319.96
+ORD-1095,2025-04-25,Cutlery Set,Home & Kitchen,1,34.99,34.99
+ORD-1096,2025-04-27,Coffee Maker,Home & Kitchen,4,59.99,239.96
+ORD-1097,2025-04-28,Storage Containers,Home & Kitchen,2,24.99,49.98
+ORD-1098,2025-04-28,Wireless Earbuds,Electronics,3,71.99,215.97
+ORD-1099,2025-04-29,Storage Containers,Home & Kitchen,1,22.49,22.49
+ORD-1100,2025-04-29,Winter Jacket,Clothing,2,119.99,239.98
+ORD-1101,2025-05-04,Wireless Earbuds,Electronics,1,79.99,79.99
+ORD-1102,2025-05-07,Coffee Maker,Home & Kitchen,2,53.99,107.98
+ORD-1103,2025-05-08,Storage Containers,Home & Kitchen,1,24.99,24.99
+ORD-1104,2025-05-08,Coffee Maker,Home & Kitchen,2,59.99,119.98
+ORD-1105,2025-05-08,Bluetooth Speaker,Electronics,1,49.99,49.99
+ORD-1106,2025-05-12,Coffee Maker,Home & Kitchen,3,59.99,179.97
+ORD-1107,2025-05-13,Phone Charger,Electronics,3,19.99,59.97
+ORD-1108,2025-05-15,Cotton T-Shirt,Clothing,5,14.99,74.95
+ORD-1109,2025-05-15,Perfume,Beauty,3,64.99,194.97
+ORD-1110,2025-05-15,Bluetooth Speaker,Electronics,1,49.99,49.99
+ORD-1111,2025-05-19,Cotton T-Shirt,Clothing,1,14.99,14.99
+ORD-1112,2025-05-24,Perfume,Beauty,2,64.99,129.98
+ORD-1113,2025-05-25,Running Shoes,Clothing,3,69.99,209.97
+ORD-1114,2025-05-25,Face Moisturizer,Beauty,2,20.69,41.38
+ORD-1115,2025-05-25,Cutlery Set,Home & Kitchen,1,34.99,34.99
+ORD-1116,2025-06-05,Bluetooth Speaker,Electronics,4,49.99,199.96
+ORD-1117,2025-06-07,Denim Jeans,Clothing,2,49.99,99.98
+ORD-1118,2025-06-07,Running Shoes,Clothing,2,69.99,139.98
+ORD-1119,2025-06-11,Smart Watch,Electronics,10,149.99,"$1,499.90"
+ORD-1120,2025-06-11,Wireless Earbuds,Electronics,1,71.99,71.99
+ORD-1121,2025-06-11,Running Shoes,Clothing,3,69.99,209.97
+ORD-1122,2025-06-12,Cotton T-Shirt,Clothing,1,13.49,13.49
+ORD-1123,2025-06-18,Smart Watch,Electronics,2,134.99,269.98
+ORD-1124,2025-06-18,Coffee Maker,Home & Kitchen,2,59.99,119.98
+ORD-1125,2025-06-20,Shampoo,Beauty,1,11.99,11.99
+ORD-1126,2025-06-20,Smart Watch,Electronics,1,149.99,149.99
+ORD-1127,2025-06-21,Phone Charger,Electronics,1,19.99,19.99
+ORD-1128,2025-06-28,Air Fryer,Home & Kitchen,2,80.99,161.98
+ORD-1129,unknown,Smart Watch,Electronics,1,149.99,149.99
+ORD-1130,2025-06-29,Cotton T-Shirt,Clothing,2,14.99,29.98
+ORD-1131,2025-06-29,Shampoo,Beauty,3,11.99,35.97
+ORD-1132,2025-06-30,Air Fryer,Home & Kitchen,2,89.99,179.98
+ORD-1133,2025-06-30,Shampoo,Beauty,3,11.99,35.97
+ORD-1134,2025-06-30,Wireless Earbuds,Electronics,3,79.99,239.97
+ORD-1135,2025-06-30,Air Fryer,Home & Kitchen,2,89.99,179.98
+ORD-1136,2025-07-02,Cotton T-Shirt,Clothing,4,13.49,53.96
+ORD-1137,2025-07-03,Air Fryer,Home & Kitchen,2,80.99,161.98
+ORD-1138,2025-07-05,Cotton T-Shirt,Clothing,2,14.99,29.98
+ORD-1139,2025-07-06,Wireless Earbuds,,5,79.99,399.95
+ORD-1140,2025-07-08,Perfume,Beauty,2,64.99,129.98
+ORD-1141,2025-07-11,Running Shoes,Clothing,3,69.99,209.97
+ORD-1142,2025-07-13,Cutlery Set,Home & Kitchen,2,34.99,69.98
+ORD-1143,2025-07-13,Phone Charger,Electronics,2,17.99,35.98
+ORD-1144,2025-07-15,Perfume,Beauty,2,58.49,116.98
+ORD-1145,2025-07-15,Coffee Maker,Home & Kitchen,2,59.99,119.98
+ORD-1146,2025-07-18,Coffee Maker,Home & Kitchen,2,59.99,119.98
+ORD-1147,2025-07-21,Winter Jacket,Clothing,2,119.99,239.98
+ORD-1148,2025-07-22,Cutlery Set,Home & Kitchen,1,34.99,34.99
+ORD-1149,2025-07-26,Phone Charger,Electronics,3,19.99,N/A
+ORD-1150,2025-07-27,Winter Jacket,Clothing,2,107.99,215.98
+ORD-1151,2025-07-28,Wireless Earbuds,Electronics,2,71.99,143.98
+ORD-1152,2025-08-02,Running Shoes,Clothing,3,69.99,209.97
+ORD-1153,2025-08-03,Smart Watch,Electronics,1,149.99,149.99
+ORD-1154,2025-08-04,Air Fryer,Home & Kitchen,2,89.99,179.98
+ORD-1155,2025-08-06,Wireless Earbuds,Electronics,2,79.99,159.98
+ORD-1156,2025-08-09,Cotton T-Shirt,Clothing,1,14.99,14.99
+ORD-1157,2025-08-11,Storage Containers,Home & Kitchen,1,24.99,24.99
+ORD-1158,2025-08-14,Cutlery Set,Home & Kitchen,1,34.99,34.99
+ORD-1159,2025-08-14,Storage Containers,Home & Kitchen,3,24.99,74.97
+ORD-1160,2025-08-17,Air Fryer,Home & Kitchen,2,80.99,161.98
+ORD-1161,2025-08-17,Bluetooth Speaker,Electronics,2,44.99,89.98
+ORD-1162,2025-08-18,Phone Charger,Electronics,2,19.99,39.98
+ORD-1163,2025-08-18,Face Moisturizer,Beauty,1,20.69,20.69
+ORD-1164,2025-08-19,Coffee Maker,Home & Kitchen,3,59.99,179.97
+ORD-1165,2025-08-21,Denim Jeans,Clothing,1,49.99,49.99
+ORD-1166,2025-08-23,Denim Jeans,Clothing,2,44.99,89.98
+ORD-1167,2025-08-23,Face Moisturizer,Beauty,2,20.69,41.38
+ORD-1168,2025-08-24,Coffee Maker,Home & Kitchen,2,53.99,107.98
+ORD-1169,2025-08-24,Cutlery Set,Home & Kitchen,1,34.99,34.99
+ORD-1170,2025-08-24,Perfume,Beauty,1,58.49,58.49
+ORD-1171,2025-08-25,Bluetooth Speaker,Electronics,3,49.99,149.97
+ORD-1172,2025-08-26,Coffee Maker,Home & Kitchen,2,53.99,107.98
+ORD-1173,2025-08-28,Air Fryer,Home & Kitchen,2,89.99,179.98
+ORD-1174,2025-09-01,Storage Containers,Home & Kitchen,1,24.99,24.99
+ORD-1175,2025-09-03,Face Moisturizer,Beauty,4,20.69,82.76
+ORD-1176,2025-09-04,Phone Charger,Electronics,4,19.99,79.96
+ORD-1177,2025-09-06,Cotton T-Shirt,Clothing,2,14.99,29.98
+ORD-1178,2025-09-06,Wireless Earbuds,Electronics,3,79.99,239.97
+ORD-1179,2025-09-07,,Home & Kitchen,2,59.99,119.98
+ORD-1180,2025-09-08,Denim Jeans,Clothing,4,44.99,179.96
+ORD-1181,2025-09-09,Shampoo,Beauty,2,10.79,21.58
+ORD-1182,2025-09-11,Face Moisturizer,Beauty,1,22.99,22.99
+ORD-1183,2025-09-11,Bluetooth Speaker,Electronics,2,49.99,99.98
+ORD-1184,2025-09-15,Perfume,Beauty,3,58.49,175.47
+ORD-1185,2025-09-15,Perfume,Beauty,3,64.99,194.97
+ORD-1186,2025-09-17,Air Fryer,Home & Kitchen,2,89.99,179.98
+ORD-1187,2025-09-17,Wireless Earbuds,Electronics,3,79.99,239.97
+ORD-1188,2025-09-18,Coffee Maker,Home & Kitchen,2,59.99,119.98
+ORD-1189,2025-09-21,Storage Containers,Home & Kitchen,2,24.99,49.98
+ORD-1190,2025-09-21,Phone Charger,Electronics,1,17.99,17.99
+ORD-1191,2025-09-25,Running Shoes,Clothing,1,69.99,69.99
+ORD-1192,2025-09-26,Bluetooth Speaker,Electronics,2,44.99,89.98
+ORD-1193,2025-09-28,Bluetooth Speaker,Electronics,1,44.99,44.99
+ORD-1194,2025-09-28,Face Moisturizer,Beauty,2,22.99,45.98
+ORD-1195,2025-09-29,Wireless Earbuds,Electronics,4,79.99,319.96
+ORD-1196,2025-09-30,Running Shoes,Clothing,2,69.99,139.98
+ORD-1197,2025-09-30,Cutlery Set,Home & Kitchen,1,31.49,31.49
+ORD-1198,2025-09-30,Face Moisturizer,Beauty,1,20.69,$20.69
+ORD-1199,2025-10-01,Running Shoes,Clothing,2,69.99,139.98
+ORD-1200,2025-10-04,Wireless Earbuds,,3,71.99,215.97
+ORD-1201,2025-10-04,Smart Watch,Electronics,2,149.99,299.98
+ORD-1202,2025-10-04,Shampoo,Beauty,3,11.99,35.97
+ORD-1203,2025-10-06,Cotton T-Shirt,Clothing,1,14.99,14.99
+ORD-1204,2025-10-07,Bluetooth Speaker,Electronics,1,49.99,49.99
+ORD-1205,2025-10-10,Winter Jacket,Clothing,3,119.99,359.97
+ORD-1206,2025-10-12,Running Shoes,Clothing,4,69.99,279.96
+ORD-1207,2025-10-14,Coffee Maker,Home & Kitchen,2,59.99,119.98
+ORD-1208,2025-10-14,Cotton T-Shirt,Clothing,1,14.99,14.99
+ORD-1209,2025-10-15,Coffee Maker,Home & Kitchen,2,59.99,119.98
+ORD-1210,2025-10-16,Phone Charger,Electronics,2,19.99,39.98
+ORD-1211,2025-10-18,Storage Containers,Home & Kitchen,4,24.99,99.96
+ORD-1212,2025-10-19,Bluetooth Speaker,Electronics,3,44.99,134.97
+ORD-1213,2025-10-25,Shampoo,Beauty,1,11.99,11.99
+ORD-1214,2025-10-27,Denim Jeans,Clothing,2,49.99,99.98
+ORD-1215,2025-10-28,Phone Charger,Electronics,5,17.99,89.95
+ORD-1216,2025-11-01,Shampoo,Beauty,3,11.99,35.97
+ORD-1217,2025-11-01,Wireless Earbuds,Electronics,1,79.99,79.99
+ORD-1218,2025-11-02,Storage Containers,Home & Kitchen,2,24.99,49.98
+ORD-1219,2025-11-02,Running Shoes,Clothing,3,69.99,209.97
+ORD-1220,2025-11-04,Phone Charger,Electronics,1,19.99,19.99
+ORD-1221,2025-11-04,Running Shoes,Clothing,4,69.99,N/A
+ORD-1222,2025-11-04,Shampoo,Beauty,1,11.99,11.99
+ORD-1223,2025-11-04,Running Shoes,Clothing,2,69.99,139.98
+ORD-1224,2025-11-05,Winter Jacket,Clothing,1,119.99,119.99
+ORD-1225,2025-11-06,Shampoo,Beauty,1,10.79,10.79
+ORD-1226,2025-11-08,Phone Charger,Electronics,1,19.99,19.99
+ORD-1227,2025-11-09,Air Fryer,Home & Kitchen,1,80.99,80.99
+ORD-1228,2025-11-11,Running Shoes,Clothing,3,62.99,188.97
+ORD-1229,2025-11-11,Winter Jacket,Clothing,3,107.99,323.97
+ORD-1230,2025-11-12,Shampoo,Beauty,1,11.99,11.99
+ORD-1231,2025-11-13,Bluetooth Speaker,Electronics,2,49.99,99.98
+ORD-1232,2025-11-14,Face Moisturizer,Beauty,1,22.99,22.99
+ORD-1233,2025-11-14,Storage Containers,Home & Kitchen,5,24.99,124.95
+ORD-1234,2025-11-16,Wireless Earbuds,Electronics,1,79.99,79.99
+ORD-1235,2025-11-16,Shampoo,Beauty,3,11.99,35.97
+ORD-1236,2025-11-17,Winter Jacket,Clothing,2,119.99,239.98
+ORD-1237,2025-11-20,Wireless Earbuds,Electronics,1,79.99,79.99
+ORD-1238,2025-11-20,Cotton T-Shirt,Clothing,1,14.99,14.99
+ORD-1239,2025-11-20,Running Shoes,Clothing,3,69.99,209.97
+ORD-1240,2025-11-21,Coffee Maker,Home & Kitchen,1,59.99,59.99
+ORD-1241,2025-11-23,Smart Watch,Electronics,5,149.99,749.95
+ORD-1242,2025-11-25,Storage Containers,Home & Kitchen,3,24.99,74.97
+ORD-1243,2025-11-26,Winter Jacket,Clothing,1,119.99,119.99
+ORD-1244,2025-11-26,Coffee Maker,Home & Kitchen,3,59.99,179.97
+ORD-1245,2025-11-27,Wireless Earbuds,Electronics,1,79.99,79.99
+ORD-1246,2025-11-28,Cotton T-Shirt,Clothing,2,14.99,29.98
+ORD-1247,2025-11-29,Cutlery Set,Home & Kitchen,3,34.99,104.97
+ORD-1248,2025-11-29,Air Fryer,Home & Kitchen,1,89.99,89.99
+ORD-1249,unknown,Cotton T-Shirt,Clothing,4,14.99,59.96
+ORD-1250,2025-11-30,Cutlery Set,Home & Kitchen,5,34.99,174.95
+ORD-1251,2025-12-02,Perfume,Beauty,3,58.49,175.47
+ORD-1252,2025-12-02,Cotton T-Shirt,Clothing,2,13.49,26.98
+ORD-1253,2025-12-02,Wireless Earbuds,Electronics,1,79.99,79.99
+ORD-1254,2025-12-02,Wireless Earbuds,Electronics,1,79.99,79.99
+ORD-1255,2025-12-02,Air Fryer,Home & Kitchen,2,89.99,179.98
+ORD-1256,2025-12-04,Cutlery Set,Home & Kitchen,2,34.99,69.98
+ORD-1257,2025-12-04,Denim Jeans,Clothing,1,49.99,49.99
+ORD-1258,2025-12-05,Air Fryer,Home & Kitchen,4,80.99,323.96
+ORD-1259,2025-12-05,Coffee Maker,,2,53.99,107.98
+ORD-1260,2025-12-06,Cotton T-Shirt,Clothing,1,14.99,14.99
+ORD-1261,2025-12-06,Winter Jacket,Clothing,1,119.99,119.99
+ORD-1262,2025-12-06,Cotton T-Shirt,Clothing,2,14.99,29.98
+ORD-1263,2025-12-06,Denim Jeans,Clothing,1,49.99,49.99
+ORD-1264,2025-12-07,Cotton T-Shirt,Clothing,1,14.99,14.99
+ORD-1265,2025-12-08,Storage Containers,Home & Kitchen,2,24.99,49.98
+ORD-1266,2025-12-09,Winter Jacket,Clothing,2,107.99,215.98
+ORD-1267,2025-12-10,Face Moisturizer,Beauty,3,22.99,68.97
+ORD-1268,2025-12-11,Running Shoes,Clothing,1,69.99,69.99
+ORD-1269,2025-12-11,Phone Charger,Electronics,2,19.99,39.98
+ORD-1270,2025-12-13,Coffee Maker,Home & Kitchen,2,59.99,119.98
+ORD-1271,2025-12-13,Cotton T-Shirt,Clothing,2,13.49,26.98
+ORD-1272,2025-12-15,Denim Jeans,Clothing,5,49.99,249.95
+ORD-1273,2025-12-16,Running Shoes,Clothing,2,69.99,139.98
+ORD-1274,2025-12-16,Wireless Earbuds,Electronics,1,79.99,79.99
+ORD-1275,2025-12-17,Shampoo,Beauty,1,11.99,11.99
+ORD-1276,2025-12-18,Face Moisturizer,Beauty,2,20.69,41.38
+ORD-1277,2025-12-18,Wireless Earbuds,Electronics,3,79.99,239.97
+ORD-1278,2025-12-18,Wireless Earbuds,Electronics,2,71.99,143.98
+ORD-1279,2025-12-18,Air Fryer,Home & Kitchen,1,89.99,89.99
+ORD-1280,2025-12-19,Coffee Maker,Home & Kitchen,1,59.99,59.99
+ORD-1281,2025-12-20,Face Moisturizer,Beauty,1,22.99,22.99
+ORD-1282,2025-12-22,Winter Jacket,Clothing,1,107.99,107.99
+ORD-1283,2025-12-22,Cutlery Set,Home & Kitchen,2,34.99,69.98
+ORD-1284,2025-12-22,Bluetooth Speaker,Electronics,2,49.99,99.98
+ORD-1285,2025-12-23,Air Fryer,Home & Kitchen,1,80.99,80.99
+ORD-1286,2025-12-25,Storage Containers,Home & Kitchen,1,24.99,24.99
+ORD-1287,2025-12-25,Air Fryer,Home & Kitchen,2,89.99,179.98
+ORD-1288,2025-12-25,Bluetooth Speaker,Electronics,4,49.99,199.96
+ORD-1289,2025-12-26,Cotton T-Shirt,Clothing,1,14.99,14.99
+ORD-1290,2025-12-28,Wireless Earbuds,Electronics,3,79.99,239.97
+ORD-1291,2025-12-28,Phone Charger,Electronics,2,19.99,39.98
+ORD-1292,2025-12-29,Storage Containers,Home & Kitchen,3,24.99,74.97
+ORD-1293,2025-12-29,Wireless Earbuds,Electronics,4,79.99,319.96
+ORD-1294,2025-12-30,Air Fryer,Home & Kitchen,2,89.99,179.98
+ORD-1295,2025-12-31,Face Moisturizer,Beauty,2,20.69,41.38
+ORD-1296,2025-12-31,Cotton T-Shirt,Clothing,2,14.99,29.98
+ORD-1297,2025-12-31,Air Fryer,Home & Kitchen,5,89.99,449.95
+ORD-1298,2025-12-31,Denim Jeans,Clothing,2,49.99,99.98
+ORD-1299,2025-12-31,Wireless Earbuds,Electronics,3,79.99,239.97
+ORD-1300,2025-12-31,Air Fryer,Home & Kitchen,2,89.99,179.98
